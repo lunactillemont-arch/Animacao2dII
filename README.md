@@ -1,3 +1,4 @@
+
 # Animacao2dII
 repositório da matéria animação 2d II
 # Projeto final de animação 2d II
@@ -24,6 +25,7 @@ Street, grafitti, cada grupo tem uma cor especifica, o grupo do kai é roxo, est
 |Attack|?|Não|passos de dança (chute pra entrega)|
 |Damage|?|Não|olha pra baixo chateado| 
 |Die|?|Não|o personagem faz sinal negativo com a mão e se agacha|
+<img width="1920" height="1080" alt="danceridle2" src="https://github.com/user-attachments/assets/1f835866-90a0-4d43-8686-57b6fb67eb07" />
 
 # Entregas: 
 - Sprite sheet de todos os movimentos.
