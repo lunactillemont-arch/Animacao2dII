@@ -3,14 +3,13 @@
 repositório da matéria animação 2d II
 # Projeto final de animação 2d II
 
-Criação do conjunto de animações de um personagem bípede para jogos 2D, desenhado e animado no Krita
- e implementado na Unity 6
+Criação do conjunto de animações de um personagem bípede para jogos 2D, desenhado e animado no Krita.
 
 # Contexto:
 GangStar, Jogo de ritmo, em fases (cyphers). O jogo será desenvolvido para PC e distribuído pela Steam, para um público-alvo de jovens e adultos que gostem de jogos ritmo, cultura street e dança.
 
 # Personagem:
-Kai Reyes, apelido “Metronome”, estado unidense. Vive em Compass Heights, que é um bairro fictício no lado leste de Port Meridian, uma cidade industrial em decadência. As fábricas fecharam no fim dos anos 90, os prédios ficaram, os empregos não. 18 anos (nasceu em 1991, o jogo se passa em 2009), Família porto-riquenha por parte de pai, afro-americana por parte de mãe.
+Kai Reyes, apelido “Metronome”, estado unidense. Vive em Compass Heights, que é um bairro fictício no lado leste de Port Meridian, uma cidade industrial em decadência. As fábricas fecharam no fim dos anos 90, os prédios ficaram, os empregos não. 18 anos (nasceu em 1991, o jogo se passa em 2009), Família porto-riquenha por parte de pai, asiática por parte de mãe.
 
 # Estilo Visual:
 Street, grafitti, cada grupo tem uma cor especifica, o grupo do kai é roxo, estilo inspirado em desenhos rápidos e com movimento.
@@ -25,6 +24,9 @@ Street, grafitti, cada grupo tem uma cor especifica, o grupo do kai é roxo, est
 |Attack|?|Não|passos de dança (chute pra entrega)|
 |Damage|?|Não|olha pra baixo chateado| 
 |Die|?|Não|o personagem faz sinal negativo com a mão e se agacha|
+
+- Concept
+<img width="1080" height="1920" alt="aaaaaaaaaaaaaaaaa" src="https://github.com/user-attachments/assets/893d62ba-f3a4-478e-94be-c88a88246957" />
 
 - Spritesheet
 <img width="2000" height="1414" alt="Jump" src="https://github.com/user-attachments/assets/c1488db0-b4aa-4e14-85e8-4e92d09ce376" />
