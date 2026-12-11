@@ -25,7 +25,21 @@ Street, grafitti, cada grupo tem uma cor especifica, o grupo do kai é roxo, est
 |Attack|?|Não|passos de dança (chute pra entrega)|
 |Damage|?|Não|olha pra baixo chateado| 
 |Die|?|Não|o personagem faz sinal negativo com a mão e se agacha|
+
+<img width="1920" height="1080" alt="dancer jump" src="https://github.com/user-attachments/assets/6b302e40-4459-4041-aa80-34d6e8c33d2e" />
+Jump
+
 <img width="1920" height="1080" alt="danceridle2" src="https://github.com/user-attachments/assets/1f835866-90a0-4d43-8686-57b6fb67eb07" />
+Idle 2
+
+<img width="1920" height="1080" alt="dancerchute" src="https://github.com/user-attachments/assets/b807d53c-c2a6-48cd-8039-bc68cee7d2db" />
+Attack
+
+<img width="1920" height="1080" alt="dancerdano" src="https://github.com/user-attachments/assets/0af5f3ed-2a42-43ea-9ebf-bad6708f5ae8" />
+Damage
+
+<img width="1920" height="1080" alt="dancerdeadcerteza" src="https://github.com/user-attachments/assets/a7609fe4-deaa-483a-89b3-7a30712d1beb" />
+Die
 
 # Entregas: 
 - Sprite sheet de todos os movimentos.
