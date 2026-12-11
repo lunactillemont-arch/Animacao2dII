@@ -26,6 +26,7 @@ Street, grafitti, cada grupo tem uma cor especifica, o grupo do kai é roxo, est
 |Damage|?|Não|olha pra baixo chateado| 
 |Die|?|Não|o personagem faz sinal negativo com a mão e se agacha|
 
+
 <img width="1920" height="1080" alt="dancer jump" src="https://github.com/user-attachments/assets/6b302e40-4459-4041-aa80-34d6e8c33d2e" />
 Jump
 
@@ -45,6 +46,4 @@ Die
 - Sprite sheet de todos os movimentos.
 - GIFs animados de cada ação.
 - Arquivos originais de cada animação no formato do Krita ( .kra).
-- Estilo gráfico Thumbnail – silhueta.
-Implementação das animações no Unity 6.
-Repositório no GitHub com o nome animacao2DII, contendo toda a documentação e os arquivos do projeto.
+- Repositório no GitHub com o nome animacao2DII, contendo toda a documentação e os arquivos do projeto.
