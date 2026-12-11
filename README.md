@@ -30,6 +30,9 @@ Street, grafitti, cada grupo tem uma cor especifica, o grupo do kai é roxo, est
 <img width="1920" height="1080" alt="dancer jump" src="https://github.com/user-attachments/assets/6b302e40-4459-4041-aa80-34d6e8c33d2e" />
 Jump
 
+<img width="1920" height="1080" alt="danceridle1" src="https://github.com/user-attachments/assets/f8a42d24-f284-4df0-8e41-3ff0d2babcf2" />
+Idle1
+
 <img width="1920" height="1080" alt="danceridle2" src="https://github.com/user-attachments/assets/1f835866-90a0-4d43-8686-57b6fb67eb07" />
 Idle 2
 
