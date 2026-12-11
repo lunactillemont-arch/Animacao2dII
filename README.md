@@ -51,7 +51,7 @@ Damage
 Die
 
 # Entregas: 
+- Concept
 - Sprite sheet de todos os movimentos.
 - GIFs animados de cada ação.
-- Arquivos originais de cada animação no formato do Krita ( .kra).
 - Repositório no GitHub com o nome animacao2DII, contendo toda a documentação e os arquivos do projeto.
