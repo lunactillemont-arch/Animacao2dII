@@ -26,6 +26,9 @@ Street, grafitti, cada grupo tem uma cor especifica, o grupo do kai é roxo, est
 |Damage|?|Não|olha pra baixo chateado| 
 |Die|?|Não|o personagem faz sinal negativo com a mão e se agacha|
 
+- Spritesheet
+<img width="2000" height="1414" alt="Jump" src="https://github.com/user-attachments/assets/c1488db0-b4aa-4e14-85e8-4e92d09ce376" />
+
 
 <img width="1920" height="1080" alt="dancer jump" src="https://github.com/user-attachments/assets/6b302e40-4459-4041-aa80-34d6e8c33d2e" />
 Jump
