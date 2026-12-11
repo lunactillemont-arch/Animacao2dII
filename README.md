@@ -18,6 +18,7 @@ Street, grafitti, cada grupo tem uma cor especifica, o grupo do kai é roxo, est
 |**Animação**|**Desenhos**|**Repetição**|**Descrição**|
 |---|---|---|---|
 |Walk|?|Sim|caminhada com groove|
+|Jump|?|Sim|salta com estilo|
 |Idle1|?|Sim|groove parado no mesmo lugar|
 |Idle2|?|Não|o personagem gira e acaba voltando para idle1|
 |Attack|?|Não|passos de dança (chute pra entrega)|
